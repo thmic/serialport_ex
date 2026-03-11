@@ -1,0 +1,37 @@
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlproject.user
+*.qmlproject.user.*
+*.user
+*.user.*
+
+# Build directories
+build-*
+*/build-*
+
+# Qt build files
+Makefile
+Makefile.*
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.app
+
+# Debug files
+debug/
+release/
+*.debug
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
